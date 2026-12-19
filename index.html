@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Weather App</h1>
+        <p>Провери времето в любимия си град</p>
+
+        <form id="searchForm">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Въведи град..."
+            >
+
+            <button type="submit">Търси</button>
+        </form>
+
+        <div class="filter-container">
+            <label for="weatherFilter">Филтър:</label>
+
+            <select id="weatherFilter">
+                <option value="all">Всички</option>
+                <option value="sunny">Слънчево</option>
+                <option value="cloudy">Облачно</option>
+                <option value="rainy">Дъждовно</option>
+            </select>
+        </div>
+
+        <p id="status"></p>
+
+        <section id="weatherCards" class="cards"></section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
